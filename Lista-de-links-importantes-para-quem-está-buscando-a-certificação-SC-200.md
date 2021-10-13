@@ -1,6 +1,6 @@
 Welcome to the sc200 wiki!
 
-[Microsoft Cloud App Security:  http://aka.ms/MCASNinjaTraining and http://aka.ms/MCASNinja
+Microsoft Cloud App Security:  http://aka.ms/MCASNinjaTraining and http://aka.ms/MCASNinja
 
 Arquitetura de referência de Segurança Cibernética da Microsoft:
 https://docs.microsoft.com/pt-br/security/cybersecurity-reference-architecture/mcra
