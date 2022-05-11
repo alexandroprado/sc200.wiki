@@ -1,5 +1,7 @@
 Welcome to the sc200 wiki!
 
+Microsoft Defender for Cloud Price Estimation Dashboard: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/microsoft-defender-for-cloud-price-estimation-dashboard/ba-p/3247622
+
 https://adoption.microsoft.com/ninja-show/
 
 https://github.com/Azure/Microsoft-Defender-for-Cloud/tree/main/Labs
