@@ -1,5 +1,9 @@
 Welcome to the sc200 wiki!
 
+https://adoption.microsoft.com/ninja-show/
+
+https://github.com/Azure/Microsoft-Defender-for-Cloud/tree/main/Labs
+
 Microsoft Cloud App Security:  http://aka.ms/MCASNinjaTraining and http://aka.ms/MCASNinja
 
 Arquitetura de referência de Segurança Cibernética da Microsoft:
